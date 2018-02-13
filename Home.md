@@ -8,7 +8,7 @@ PanelCheck allows .cvs, .txt, .xls and .xlsx data formats. Simply use file/impor
 
 # Initial inspections
 bla, bla
-
+![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Ex1.pdf)
 # Plots 
 bla, bla
 
