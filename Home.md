@@ -8,12 +8,16 @@ PanelCheck allows .cvs, .txt, .xls and .xlsx data formats. Simply use file/impor
 
 # Initial inspections
 bla, bla
-![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Ex1.pdf)
+
+
 # Plots 
 bla, bla
 
 ## Panel plot [set correct name and description]
 This plot shows individual ... on y-axis versus ... on the x-axis, connected by... 
+
+![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Ex1.pdf)
+
 
 ## Attribute plot [set correct name and description]
 Another informative plot for ???
