@@ -16,7 +16,13 @@ bla, bla
 ## Panel plot [set correct name and description]
 This plot shows individual ... on y-axis versus ... on the x-axis, connected by... 
 
-![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Ex1.pdf)
+Inline-style: 
+![alt text](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Ex1.png "Logo Title Text 1")
+
+Reference-style: 
+![alt text][logo]
+
+[logo]: https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Ex1.png "Logo Title Text 2"
 
 
 ## Attribute plot [set correct name and description]
