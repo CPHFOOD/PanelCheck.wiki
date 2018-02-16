@@ -36,10 +36,7 @@ bla, bla
 # Export results
 bla, bla
 
-
-![alt text][llogo]
-[llogo]: https://github.com/CPHFOOD/PanelCheck/blob/master/figs/test.jpg "Text to test logo"
-
+![Text to test image](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/test.jpg) 
 
 
 
