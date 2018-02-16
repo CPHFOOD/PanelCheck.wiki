@@ -37,8 +37,8 @@ bla, bla
 bla, bla
 
 
-![alt text][logo]
-[logo]: https://github.com/CPHFOOD/PanelCheck/blob/master/figs/test.jpg "Text to test logo"
+![alt text][llogo]
+[llogo]: https://github.com/CPHFOOD/PanelCheck/blob/master/figs/test.jpg "Text to test logo"
 
 
 
