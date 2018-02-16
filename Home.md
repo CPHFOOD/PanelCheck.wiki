@@ -36,7 +36,7 @@ bla, bla
 # Export results
 bla, bla
 
-
+[logo]: https://github.com/CPHFOOD/PanelCheck/blob/master/figs/test.jpg
 
 
 
