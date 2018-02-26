@@ -13,7 +13,7 @@
 2. Install program via double-clicks and other normal installation procedures.  
 
 # Import data
-PanelCheck allows .cvs, .txt, .xls and .xlsx data formats. Simply use file/import/... to point at the file you want to analyse and import it. 
+PanelCheck allows .cvs, .txt, .xls and .xlsx data formats. Simply use File/Import/... to point at the file you want to analyse and import it. 
 
 # Initial inspections
 bla, bla
