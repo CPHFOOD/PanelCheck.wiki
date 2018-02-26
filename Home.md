@@ -3,7 +3,6 @@
 
 # Installation
 
-https://github.com/CPHFOOD/PanelCheck
 ## For Mac iOS
 1. Download PanelCheck from right hand side on this [Github page](https://github.com/CPHFOOD/PanelCheck)
 2. Unzip and place the entire folder somewhere on your computer (e.g. Desktop or Applications) 
