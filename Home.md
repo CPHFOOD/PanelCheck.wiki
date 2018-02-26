@@ -13,39 +13,32 @@
 2. Install program via double-clicks and other normal installation procedures.  
 
 # Import data
-PanelCheck allows .cvs, .txt, .xls and .xlsx data formats. Simply use File/Import/... to point at the file you want to analyse and import it. 
+PanelCheck allows .cvs, .txt, .xls and .xlsx data formats. Simply use File/Import/... to point at the file you want to analyse and import it. Initially you will be asked on the organisation of the data. I.e. which coloumn that refer to samples, assessors and replicates, and whether to import all attributes (coloumns) found in the data sheet.
 
 # Initial inspections
-bla, bla
+After import of the data, initial inspection can be done highlighting various aspects of the data. For instance a Lineplot of the consistency in scorering the same sample across all attributes all assessors can be done from "Univariate"/"Line Plots"/"Sensory Data"/"Bread 1"/"Overview Plot" 
 
+![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/LineplotPC.png) 
 
-# Plots 
-bla, bla
+Revealing one panel per assessor with replicates as lines (in this case two - blue and dotted red) 
 
-## Panel plot [set correct name and description]
-This plot shows individual ... on y-axis versus ... on the x-axis, connected by... 
+![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Lineplot.png)
 
-![alt text][logo]
+# Mean and standard deviation
+From "Univariate"/"Mean & STD Plots"/"Sensory Data"/"Overview Plot (assessors)" the mean and std for each assessor (panel) each attribute (x-axis) are shown. 
 
-[logo]: https://github.com/CPHFOOD/PanelCheck/blob/master/figs/Ex1.png "Logo Title Text 2"
+![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/MeanStd.png)
 
-## Attribute plot [set correct name and description]
-Another informative plot for ???
+# PCA
+From "Consensus"/"Sensory Data"/"PCA Correlation Loadings", the correlation loadings between the different attributes are highlighted: 
+![](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/PCAcorrload.png)
+For instance, the attributes "Salt-t", "Bread-od" and "Tough" seems to be correlated. One can switch between the components to be visualized using the arrow-bottom at the bottom of the page.  
 
 # Statistical analysis 
-bla, bla
+To appear
 
-## Inference plot [set correct name and description]
-This plot shows individual ... on y-axis versus ... on the x-axis, connected by... 
-
-# Multivariate [set description]
-bla, bla
+## Inference plot
+To appear
 
 # Export results
-bla, bla
-
-![Text to test image](https://github.com/CPHFOOD/PanelCheck/blob/master/figs/test.jpg) 
-
-
-
-
+To appear
