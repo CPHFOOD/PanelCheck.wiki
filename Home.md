@@ -4,9 +4,10 @@
 # Installation
 
 ## For Mac iOS
-1. Download PanelCheck from right hand side on this [Github page](https://github.com/CPHFOOD/PanelCheck)
-2. Unzip and place the entire folder somewhere on your computer (e.g. Desktop or Applications) 
-3. Go to /PanelCheck-master/PanelCheck and Ctrl+mouse-click on the icon. Choose "Open" followed by "allow". OBS: If you double-click the security settings will probably not allow you to open the content. 
+1. Make sure you have **Mac iOS High Sierra** (or a later version) as operating system
+2. Download PanelCheck from right hand side on this [Github page](https://github.com/CPHFOOD/PanelCheck)
+3. Unzip and place the entire folder somewhere on your computer (e.g. Desktop or Applications) 
+4. Go to /PanelCheck-master/PanelCheck and Ctrl+mouse-click on the icon. Choose "Open" followed by "allow". OBS: If you double-click the security settings will probably not allow you to open the content. 
 
 ## For Windows
 1. Go to the [Sourceforge webpage](https://sourceforge.net/projects/sensorytool/) and download the .exe file
