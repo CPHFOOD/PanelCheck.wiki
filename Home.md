@@ -40,6 +40,3 @@ To appear
 
 ## Inference plot
 To appear
-
-# Export results
-To appear
